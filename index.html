@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahatma Centro Estético — Carrasco, Montevideo</title>
+    <meta name="description" content="Mahatma Centro Estético. Masajes, depilación láser, cosmetología, reiki y más. Equilibrio y bienestar en Carrasco, Montevideo y Tacuarembó.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ======================== NAVBAR ======================== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#inicio" class="nav-logo">
+                <img src="img/navlogo-removebg-preview.png" alt="Mahatma Centro Estético">
+            </a>
+            <button class="hamburger" id="hamburger" aria-label="Abrir menú">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#resenas">Reseñas</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- ======================== HERO ======================== -->
+    <section class="hero" id="inicio">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="img/video.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content reveal">
+            <img src="img/logo-removebg-preview%20(8).png" alt="Mahatma Centro Estético" class="hero-logo">
+            <p class="hero-slogan">Equilibrio y bienestar&nbsp;</p>
+            <p class="hero-location"><i class="fa-solid fa-location-dot"></i> Carrasco, Montevideo | Tacuarembó</p>
+            <a href="https://wa.me/59892586449" target="_blank" rel="noopener noreferrer" class="btn-hero">
+                <i class="fa-brands fa-whatsapp"></i> Hacé tu reserva
+            </a>
+        </div>
+    </section>
+
+    <!-- ======================== SERVICIOS ======================== -->
+    <section class="section" id="servicios">
+        <div class="container">
+
+            <!-- MASAJES -->
+            <div class="section-header reveal">
+                <h2>Masajes</h2>
+                <p>Técnicas personalizadas para tu recuperación y bienestar</p>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card reveal" data-service="masaje_terapeutico">
+                    <div class="service-icon"><i class="fa-solid fa-hand-sparkles"></i></div>
+                    <h3>Masaje Terapéutico</h3>
+                    <p class="service-short">Tratamiento focalizado para aliviar el dolor y recuperar la movilidad muscular.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="masaje_descontracturante">
+                    <div class="service-icon"><i class="fa-solid fa-hands"></i></div>
+                    <h3>Masaje Descontracturante</h3>
+                    <p class="service-short">Libera contracturas profundas y alivia la tensión acumulada en espalda y cuello.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="masaje_relajante">
+                    <div class="service-icon"><i class="fa-solid fa-spa"></i></div>
+                    <h3>Masaje Relajante</h3>
+                    <p class="service-short">Conexión plena entre cuerpo y mente. Reducción del estrés y bienestar total.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="piedras_calientes">
+                    <div class="service-icon"><i class="fa-solid fa-fire"></i></div>
+                    <h3>Piedras Calientes</h3>
+                    <p class="service-short">El calor de las piedras volcánicas penetra en los tejidos para una relajación profunda.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="drenaje_linfatico">
+                    <div class="service-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <h3>Drenaje Linfático</h3>
+                    <p class="service-short">Estimula el sistema linfático para eliminar toxinas y reducir la retención de líquidos.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="masaje_hawaiano">
+                    <div class="service-icon"><i class="fa-solid fa-water"></i></div>
+                    <h3>Masaje Hawaiano</h3>
+                    <p class="service-short">Movimientos fluidos y envolventes inspirados en la tradición Lomi Lomi hawaiana.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="masaje_deportivo">
+                    <div class="service-icon"><i class="fa-solid fa-person-running"></i></div>
+                    <h3>Masaje Deportivo</h3>
+                    <p class="service-short">Preparación y recuperación muscular óptima para deportistas de todos los niveles.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+            </div>
+
+            <!-- OTROS SERVICIOS -->
+            <div class="services-divider reveal">
+                <h2>Otros Servicios</h2>
+                <p>Tratamientos estéticos y terapias energéticas para tu salud integral</p>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card reveal" data-service="depilacion_laser">
+                    <div class="service-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3>Depilación Láser</h3>
+                    <p class="service-short">Eliminación permanente del vello con tecnología láser de última generación.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="electrodos">
+                    <div class="service-icon"><i class="fa-solid fa-plug"></i></div>
+                    <h3>Electrodos</h3>
+                    <p class="service-short">Electroterapia para la estimulación muscular, reducción del dolor y rehabilitación.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="ventosas">
+                    <div class="service-icon"><i class="fa-solid fa-circle-dot"></i></div>
+                    <h3>Ventosas</h3>
+                    <p class="service-short">Técnica milenaria de cupping que mejora la circulación y libera tensiones profundas.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="reflexologia">
+                    <div class="service-icon"><i class="fa-solid fa-shoe-prints"></i></div>
+                    <h3>Reflexología</h3>
+                    <p class="service-short">Estimulación de puntos reflejos en los pies para equilibrar órganos y sistemas del cuerpo.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="cosmetologia">
+                    <div class="service-icon"><i class="fa-solid fa-face-smile"></i></div>
+                    <h3>Cosmetología</h3>
+                    <p class="service-short">Tratamientos faciales y corporales con cosmética profesional para el cuidado de tu piel.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="auriculoterapia">
+                    <div class="service-icon"><i class="fa-solid fa-ear-listen"></i></div>
+                    <h3>Auriculoterapia</h3>
+                    <p class="service-short">Estimulación de puntos terapéuticos en el oído para aliviar dolencias físicas y emocionales.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="reiki">
+                    <div class="service-icon"><i class="fa-solid fa-hands-praying"></i></div>
+                    <h3>Reiki</h3>
+                    <p class="service-short">Canalización de energía universal para restaurar el equilibrio físico, mental y espiritual.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+                <div class="service-card reveal" data-service="registros_akashicos">
+                    <div class="service-icon"><i class="fa-solid fa-book-open"></i></div>
+                    <h3>Registros Akáshicos</h3>
+                    <p class="service-short">Acceso a la memoria del alma para comprender patrones, bloqueos y el propósito de vida.</p>
+                    <span class="card-link">Ver más →</span>
+                </div>
+
+            </div>
+
+            <!-- PROMO -->
+            <div class="promo-banner reveal">
+                <div class="promo-badge">PROMO</div>
+                <div class="promo-content">
+                    <h3 class="promo-title">Depilación Definitiva</h3>
+                    <p class="promo-subtitle">2 amigas por <strong>$4.000</strong> la sesión</p>
+                    <p class="promo-detail">Todas las zonas incluidas &nbsp;·&nbsp; Resultados desde las primeras sesiones</p>
+                </div>
+                <a href="https://wa.me/59892586449?text=Hola!%20Me%20interesa%20la%20promo%20de%20depilaci%C3%B3n%20definitiva%20%F0%9F%92%AB" target="_blank" rel="noopener noreferrer" class="btn-promo">
+                    <i class="fa-brands fa-whatsapp"></i> Quiero esta promo
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================== MODAL SERVICIOS ======================== -->
+    <div class="modal-overlay" id="modalOverlay" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+        <div class="modal" id="modal">
+            <button class="modal-close" id="modalClose" aria-label="Cerrar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="modal-icon" id="modalIcon"></div>
+            <h3 id="modalTitle"></h3>
+            <div class="modal-desc" id="modalDesc"></div>
+            <a href="https://wa.me/59892586449" target="_blank" rel="noopener noreferrer" class="btn-primary modal-cta">
+                <i class="fa-brands fa-whatsapp"></i> Consultar
+            </a>
+        </div>
+    </div>
+
+    <!-- ======================== NOSOTROS ======================== -->
+    <section class="section section-alt" id="nosotros">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Mahatma Centro Estético</h2>
+                <p>Conocé al equipo detrás de cada tratamiento</p>
+            </div>
+
+            <div class="about-text reveal">
+                <p>En Mahatma Centro Estético, hemos creado un espacio donde el equilibrio y el bienestar son el centro de todo lo que hacemos. Cada uno de nuestros servicios está pensado para cuidar tu salud de forma integral: cuerpo, mente y espíritu.</p>
+                <p>Creemos que el bienestar no es un lujo, sino una necesidad. Por eso trabajamos con técnicas profesionales, productos de calidad y, sobre todo, con una atención cálida y personalizada que hace que cada visita sea una experiencia única.</p>
+                <p>Nuestro equipo está en constante formación para ofrecerte lo mejor en masajes terapéuticos, estética, terapias energéticas y mucho más. Porque cuando vos estás bien, todo lo demás fluye.</p>
+            </div>
+
+            <div class="team-grid">
+                <div class="team-member reveal">
+                    <div class="team-avatar">
+                        <img src="img/melica.png" alt="Melica">
+                    </div>
+                    <h3 class="team-name">Melica</h3>
+                    <p class="team-role">[Cargo a completar]</p>
+                </div>
+                <div class="team-member reveal">
+                    <div class="team-avatar">
+                        <img src="img/valentina.png" alt="Valentina">
+                    </div>
+                    <h3 class="team-name">Valentina</h3>
+                    <p class="team-role">[Cargo a completar]</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================== RESEÑAS ======================== -->
+    <section class="section" id="resenas">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Lo que dicen nuestras clientas</h2>
+                <p>Opiniones reales de quienes ya vivieron la experiencia Mahatma</p>
+            </div>
+
+            <div class="google-rating reveal">
+                <div class="rating-badge">
+                    <i class="fa-brands fa-google"></i>
+                    <div class="rating-info">
+                        <div class="rating-stars">
+                            <span class="stars">★★★★★</span>
+                            <span class="rating-number">5.0</span>
+                        </div>
+                        <span class="rating-count">21 opiniones en Google</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="reviews-section reveal">
+                <div class="carousel">
+                    <button class="carousel-btn" id="prevBtn" aria-label="Anterior">
+                        <i class="fa-solid fa-chevron-left"></i>
+                    </button>
+                    <div class="carousel-track-wrap">
+                        <div class="carousel-track" id="carouselTrack">
+
+                            <div class="review-card active">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">N</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Natalia Barrenechea</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace 8 meses</span>
+                                    </div>
+                                </div>
+                                <p>"Hermoso lugar! su dueña Melica es una persona preciosa, y el servicio muy recomendado."</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">A</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Agencia H · Local Guide</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace 10 meses</span>
+                                    </div>
+                                </div>
+                                <p>"Excelente atención y servicio! Me descontracturaron todo el cuerpo en una sola sesión de 45' !!! Unas genias Melika y Lorena! 100% recomendadas"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">C</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Catalina Silva Bachino</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Hermoso lugar para ir a darte un mimo a vos mismo! La mejor atención y buenas profesionales. Recomiendo!"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">I</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Ine Boggio Devincenzi</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Un placer desde que pasas la puerta. Paz y energía totalmente positiva. Los masajes son increíbles.... salís totalmente desestresada. Gracias"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">M</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Milagros Ceballe</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"La mejor atención y servicio! Siempre te reciben con una sonrisa, y te vas renovada/o !"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">J</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Julieta Peralta</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"De las mejores experiencias con Mélica y María de los Ángeles, una calidez y atención personalizada hermosa, lo mejor de lo mejor"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">S</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Sharon Beheraborde</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Hermosa la atención, y muy agradable el lugar"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">R</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Renata Medici</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Todo de 10!! Melica da el mejor servicio 🙌🏻 más que recomendable"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">M</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Mercedes Rios</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Excelente experiencia muy buena atención recomiendo 100%"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">G</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Graciela Perez</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Siempre muy atentas y simpáticas y el masaje es excelente y muy completo"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">P</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Paola Terra</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Es un camino de ida! Todo excelente !"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">T</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Thiago Agustin</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Los mejores masajes de mi vida"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">F</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Florencia Coruchini · Local Guide</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Excelente Atención"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">V</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Virginia Jaume</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Hace un año</span>
+                                    </div>
+                                </div>
+                                <p>"Espectacular todo !!!"</p>
+                            </div>
+
+                            <div class="review-card">
+                                <div class="review-header">
+                                    <div class="reviewer-avatar">P</div>
+                                    <div class="reviewer-info">
+                                        <span class="reviewer-name">Pablo Gutierrez · Local Guide</span>
+                                        <div class="stars">★★★★★</div>
+                                        <span class="review-time">Editado hace un mes</span>
+                                    </div>
+                                </div>
+                                <p>"Excepcional servicio y la mejor atención la de Meli"</p>
+                            </div>
+
+                        </div><!-- /carousel-track -->
+                    </div><!-- /carousel-track-wrap -->
+                    <button class="carousel-btn" id="nextBtn" aria-label="Siguiente">
+                        <i class="fa-solid fa-chevron-right"></i>
+                    </button>
+                </div><!-- /carousel -->
+                <div class="carousel-dots" id="carouselDots"></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================== CONTACTO ======================== -->
+    <section class="section section-alt" id="contacto">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Contacto</h2>
+                <p>Estamos en Carrasco, Montevideo — escribinos o llamanos</p>
+            </div>
+
+            <div class="contact-grid reveal">
+
+                <a href="tel:+59892586449" class="contact-card phone">
+                    <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">Llamadas</span>
+                        <span class="contact-value">092 586 449</span>
+                    </div>
+                    <span class="contact-btn">Llamar</span>
+                </a>
+
+                <a href="https://wa.me/59892586449" target="_blank" rel="noopener noreferrer" class="contact-card whatsapp">
+                    <div class="contact-icon"><i class="fa-brands fa-whatsapp"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">WhatsApp</span>
+                        <span class="contact-value">092 586 449</span>
+                    </div>
+                    <span class="contact-btn">Escribir</span>
+                </a>
+
+                <a href="https://www.instagram.com/mahatma_centroestetico/" target="_blank" rel="noopener noreferrer" class="contact-card instagram">
+                    <div class="contact-icon"><i class="fa-brands fa-instagram"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">Instagram</span>
+                        <span class="contact-value">@mahatma_centroestetico</span>
+                    </div>
+                    <span class="contact-btn">Seguir</span>
+                </a>
+
+                <a href="mailto:" class="contact-card email">
+                    <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">Email</span>
+                        <span class="contact-value">[completar correo]</span>
+                    </div>
+                    <span class="contact-btn">Escribir</span>
+                </a>
+
+                <a href="https://www.google.com/maps/place/Mahatma+Centro+Est%C3%A9tico/@-34.8778529,-56.0725134,17z/" target="_blank" rel="noopener noreferrer" class="contact-card address">
+                    <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+                    <div class="contact-text">
+                        <span class="contact-label">Dirección</span>
+                        <span class="contact-value">Dr. Fructuoso Pittaluga Hijo 6367, Carrasco</span>
+                    </div>
+                    <span class="contact-btn">Ver mapa</span>
+                </a>
+
+            </div>
+
+            <!-- HORARIOS -->
+            <div class="schedule-bar reveal">
+                <div class="schedule-bar-title">
+                    <i class="fa-solid fa-clock"></i>
+                    <span>Horarios de atención</span>
+                </div>
+                <div class="schedule-days">
+                    <div class="schedule-day">
+                        <span class="sday-name">Lunes</span>
+                        <span class="sday-hours">9–21 hs</span>
+                    </div>
+                    <div class="schedule-day">
+                        <span class="sday-name">Martes</span>
+                        <span class="sday-hours">9–21 hs</span>
+                    </div>
+                    <div class="schedule-day">
+                        <span class="sday-name">Miércoles</span>
+                        <span class="sday-hours">9–21 hs</span>
+                    </div>
+                    <div class="schedule-day">
+                        <span class="sday-name">Jueves</span>
+                        <span class="sday-hours">9–21 hs</span>
+                    </div>
+                    <div class="schedule-day">
+                        <span class="sday-name">Viernes</span>
+                        <span class="sday-hours">9–21 hs</span>
+                    </div>
+                    <div class="schedule-day schedule-day--closed">
+                        <span class="sday-name">Sábado</span>
+                        <span class="sday-hours">Cerrado</span>
+                    </div>
+                    <div class="schedule-day schedule-day--closed">
+                        <span class="sday-name">Domingo</span>
+                        <span class="sday-hours">Cerrado</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- NOTA TACUAREMBÓ -->
+            <div class="tacuarembo-note reveal">
+                <i class="fa-solid fa-map-pin"></i>
+                <p><strong>Tacuarembó:</strong> Una semana al mes visitamos Tacuarembó. Consultá disponibilidad por WhatsApp.</p>
+                <a href="https://wa.me/59892586449?text=Hola!%20Quiero%20saber%20disponibilidad%20en%20Tacuaremb%C3%B3" target="_blank" rel="noopener noreferrer" class="btn-tac">Consultar →</a>
+            </div>
+
+            <!-- MAPA -->
+            <div class="map-wrap reveal">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3282.9509!2d-56.0725134!3d-34.8778529!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x959f870054dd39c5%3A0x8662fc520080bf22!2sMahatma%20Centro%20Est%C3%A9tico!5e0!3m2!1ses!2suy!4v1749200000000"
+                    width="100%"
+                    height="400"
+                    style="border:0;"
+                    allowfullscreen=""
+                    loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"
+                    title="Ubicación de Mahatma Centro Estético en Google Maps">
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ======================== FOOTER ======================== -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <img src="img/logo-removebg-preview%20(8).png" alt="Mahatma Centro Estético" class="footer-logo">
+                <span class="footer-slogan">Equilibrio y bienestar 🤍</span>
+            </div>
+            <div class="footer-contact">
+                <span class="footer-col-title">Contacto</span>
+                <a href="tel:+59892586449"><i class="fa-solid fa-phone"></i> 092 586 449</a>
+                <a href="https://wa.me/59892586449" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+                <a href="https://www.instagram.com/mahatma_centroestetico/" target="_blank" rel="noopener noreferrer"><i class="fa-brands fa-instagram"></i> @mahatma_centroestetico</a>
+                <a href="mailto:"><i class="fa-solid fa-envelope"></i> [completar email]</a>
+            </div>
+            <nav class="footer-nav" aria-label="Navegación del footer">
+                <span class="footer-col-title">Navegación</span>
+                <ul>
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#servicios">Servicios</a></li>
+                    <li><a href="#nosotros">Nosotros</a></li>
+                    <li><a href="#resenas">Reseñas</a></li>
+                    <li><a href="#contacto">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class="footer-copy">
+            <p>© 2026 Mahatma Centro Estético. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ======================== WHATSAPP FAB ======================== -->
+    <a href="https://wa.me/59892586449" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <i class="fa-brands fa-whatsapp"></i>
+        <span class="wpp-tooltip">¡Escribinos!</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
